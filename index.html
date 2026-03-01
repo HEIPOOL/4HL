@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Heitor & Lívia • 4 Meses</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-animals">
+            <img src="https://casardescasarrecasar.blogfolha.uol.com.br/files/2015/04/kissing-rabbits.jpg" alt="Coelho" class="animal coelho-hero" id="coelhoHero"><!-- SUBSTITUIR -->
+            <img src="https://media.istockphoto.com/id/954295798/pt/foto/loving-couple-of-rats.jpg?s=612x612&w=0&k=20&c=X5CgsAWdwpFuSTHIKmmPPiodlbs65QOZDpvEKp9uEdU=" alt="Rato" class="animal rato-hero-1" id="ratoHero1"><!-- SUBSTITUIR -->
+            <img src="https://images.vexels.com/media/users/3/256323/isolated/lists/87838d67f8e13ad5aeb892fc320f724f-sol-lindo.png" alt="Pôr do Sol" class="animal sol-hero" id="solHero"><!-- SUBSTITUIR -->
+        </div>
+        <div class="hero-content">
+            <h1 class="titulo-casal">Heitor & Lívia</h1>
+            <p class="subtitulo">4 meses de muitos que ainda virão</p>
+            <div class="contador-principal">
+                <span class="contador-numero" id="diasReencontro">36</span>
+                <span class="contador-label">dias para matarmos a saudade</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTADORES -->
+    <section class="contadores">
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon">💞</div>
+                <h3>Reencontro</h3>
+                <div class="big-number" id="diasAte06Abril">36</div>
+                <p>dias até 06/04/2026</p>
+                <small>vamos matar a saudade!</small>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎉</div>
+                <h3>4 meses</h3>
+                <div class="big-number" id="diasAte02Marco">1</div>
+                <p>dias até 02/03/2026</p>
+                <small>aniversário de namoro</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALENDÁRIO INTERATIVO -->
+    <section class="calendario-section">
+        <h2 class="section-title">📅 Calendário de Comemorações</h2>
+        <div class="calendario-wrapper">
+            <div class="mes-header">
+                <button class="mes-nav" id="mesAnterior">〈</button>
+                <h3 id="mesAtual">Março 2026</h3>
+                <button class="mes-nav" id="mesProximo">〉</button>
+            </div>
+            <div class="dias-semana">
+                <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+            </div>
+            <div class="dias-grid" id="calendarioGrid">
+                <!-- gerado via JS -->
+            </div>
+        </div>
+        <div class="legenda">
+            <span class="legenda-item"><span class="dot" style="background: #ffd966;"></span> Datas especiais</span>
+            <span class="legenda-item"><span class="dot" style="background: #ff6b6b;"></span> Hoje (01/03)</span>
+        </div>
+    </section>
+
+    <!-- LINHA DO TEMPO DOS SITES -->
+    <section class="timeline-sites">
+        <h2 class="section-title">✨ Nossa história online</h2>
+        <div class="sites-grid" id="sitesGrid">
+            <!-- Cards gerados via JS -->
+        </div>
+    </section>
+
+    <!-- GALERIA DE FOTOS -->
+    <section class="galeria">
+        <h2 class="section-title">📸 Momentos atuais • Jan/Fev 2026</h2>
+        <div class="grid-fotos" id="gridFotos">
+            <!-- Todas as 23 fotos serão inseridas via JS -->
+        </div>
+    </section>
+
+    <!-- MENSAGEM ESPECIAL -->
+    <section class="mensagem">
+        <div class="envelope" id="envelope">
+            <div class="envelope-front">
+                <span class="envelope-emoji">💌</span>
+                <p>Clique para abrir</p>
+            </div>
+            <div class="envelope-inside">
+                <h3>Para você, Lívia</h3>
+                <p class="texto-mensagem">
+                    Cada dia ao seu lado é um novo pôr do sol mais bonito.<br>
+                    Que venham infinitos meses, anos e vidas. Te amo!
+                </p>
+                <span class="assinatura">com amor, Heitor</span>
+            </div>
+        </div>
+        <!-- Coelhos decorativos -->
+        <img src="https://i.pinimg.com/736x/7e/71/81/7e7181b92dcddecc083ee87920cbbaed.jpg" alt="" class="coelho-msg" id="coelhoMsg"><!-- SUBSTITUIR -->
+        <img src="https://external-preview.redd.it/IgXHWhn_SZmDWQ5Y2I4V1mFppc5z6_gSh46LY81gao8.jpg?width=640&crop=smart&auto=webp&s=85e09bc3ad19246d068d7a25475be29c0343dc99" alt="" class="rato-msg" id="ratoMsg"><!-- SUBSTITUIR -->
+    </section>
+
+    <!-- MODAL DE PRÉVIA DOS SITES -->
+    <div class="modal" id="siteModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3 id="modalTitulo"></h3>
+            <div class="modal-preview" id="modalPreview">
+                <!-- Simulação da imagem do site -->
+            </div>
+            <p id="modalDescricao"></p>
+            <a href="#" id="modalLink" target="_blank" class="modal-btn">Visitar site</a>
+        </div>
+    </div>
+
+    <!-- MODAL DE FOTO EXPANDIDA -->
+    <div class="modal" id="fotoModal">
+        <div class="modal-content modal-foto">
+            <span class="modal-close" id="closeFotoModal">&times;</span>
+            <img src="" alt="" id="fotoExpandida">
+            <div class="foto-nav">
+                <button id="fotoAnterior">〈</button>
+                <button id="fotoProximo">〉</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>feito com ❤️ para comemorar 4 meses • 01/03/2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
